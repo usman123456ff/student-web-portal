@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal — Courses</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon">SP</span>
+        StudentPortal
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./registration.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="./dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="./courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="./feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Page Header ── -->
+  <div class="page-header">
+    <div class="container">
+      <div class="page-header-tag">Course Catalog</div>
+      <h1>Available Courses</h1>
+      <p>Select the courses you wish to enroll in this semester and submit your selection.</p>
+    </div>
+  </div>
+
+  <!-- ── Courses Content ── -->
+  <div class="page-wrapper" style="padding-top:0;">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+
+          <form id="courses-form">
+
+            <!-- Intro label -->
+            <p class="font-mono" style="font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-dim); margin-bottom:24px;">
+              Select one or more courses ↓
+            </p>
+
+            <!-- Course list -->
+            <div class="course-list fade-in">
+
+              <div class="course-item">
+                <input type="checkbox" id="c1" name="courses" value="Web Development" />
+                <label for="c1">Web Development</label>
+                <span class="course-meta">CS-401</span>
+              </div>
+
+              <div class="course-item">
+                <input type="checkbox" id="c2" name="courses" value="Artificial Intelligence" />
+                <label for="c2">Artificial Intelligence</label>
+                <span class="course-meta">CS-510</span>
+              </div>
+
+              <div class="course-item">
+                <input type="checkbox" id="c3" name="courses" value="Database Systems" />
+                <label for="c3">Database Systems</label>
+                <span class="course-meta">CS-320</span>
+              </div>
+
+              <div class="course-item">
+                <input type="checkbox" id="c4" name="courses" value="Mobile App Development" />
+                <label for="c4">Mobile App Development</label>
+                <span class="course-meta">CS-450</span>
+              </div>
+
+            </div>
+
+            <!-- Selection counter -->
+            <div id="selection-count" class="font-mono mt-4" style="font-size:0.8rem; color:var(--text-dim);">
+              0 courses selected
+            </div>
+
+            <hr class="divider" />
+
+            <!-- Buttons -->
+            <div class="d-flex gap-3 flex-wrap">
+              <button type="submit" class="btn-gold">
+                ✅ Submit Courses
+              </button>
+              <a href="./dashboard.html" class="btn-ghost">
+                ← Back to Dashboard
+              </a>
+            </div>
+
+          </form>
+
+        </div>
+
+        <!-- Sidebar info -->
+        <div class="col-lg-4 mt-5 mt-lg-0">
+          <div style="background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:28px;">
+            <h4 style="font-family:var(--font-display); color:var(--text); font-size:1rem; margin-bottom:16px;">
+              Enrollment Info
+            </h4>
+            <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:14px;">
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:var(--accent);">→</span>
+                <span style="font-size:0.85rem; color:var(--text-muted);">You may select multiple courses per semester.</span>
+              </li>
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:var(--accent);">→</span>
+                <span style="font-size:0.85rem; color:var(--text-muted);">Selections are saved for your session in local storage.</span>
+              </li>
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:var(--accent);">→</span>
+                <span style="font-size:0.85rem; color:var(--text-muted);">You'll receive a confirmation once you submit.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="container">
+      <p>© 2024 StudentPortal &nbsp;·&nbsp; Client-Side Only</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Live selection counter
+    document.addEventListener('DOMContentLoaded', () => {
+      const checkboxes = document.querySelectorAll('input[name="courses"]');
+      const counter = document.getElementById('selection-count');
+
+      function updateCount() {
+        const n = Array.from(checkboxes).filter(cb => cb.checked).length;
+        counter.textContent = n + ' course' + (n !== 1 ? 's' : '') + ' selected';
+        counter.style.color = n > 0 ? 'var(--accent)' : 'var(--text-dim)';
+      }
+
+      checkboxes.forEach(cb => cb.addEventListener('change', updateCount));
+
+      // Restore previously selected courses from localStorage
+      const saved = localStorage.getItem('sp_enrolled_courses');
+      if (saved) {
+        const savedCourses = JSON.parse(saved);
+        checkboxes.forEach(cb => {
+          if (savedCourses.includes(cb.value)) cb.checked = true;
+        });
+        updateCount();
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal — Feedback</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon">SP</span>
+        StudentPortal
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./registration.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="./dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="./courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="./feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Page Header ── -->
+  <div class="page-header">
+    <div class="container">
+      <div class="page-header-tag">Student Voice</div>
+      <h1>Share Your Feedback</h1>
+      <p>Help us improve the portal and courses by sharing your honest experience.</p>
+    </div>
+  </div>
+
+  <!-- ── Feedback Form ── -->
+  <div class="page-wrapper" style="padding-top:0;">
+    <div class="container">
+      <div class="form-section">
+        <div class="form-panel fade-in">
+
+          <div class="form-panel-header">
+            <h2>Feedback Form</h2>
+            <p>Your feedback is stored locally and not shared externally.</p>
+          </div>
+
+          <form id="feedback-form" novalidate>
+
+            <!-- Name -->
+            <div class="mb-4">
+              <label class="form-label" for="fb-name">Your Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="fb-name"
+                placeholder="Enter your full name"
+              />
+              <div class="invalid-feedback">Your name is required.</div>
+            </div>
+
+            <!-- Comments -->
+            <div class="mb-4">
+              <label class="form-label" for="fb-comment">Comments</label>
+              <textarea
+                class="form-control"
+                id="fb-comment"
+                rows="5"
+                placeholder="Share your thoughts about the portal, courses, or your experience…"
+                style="resize:vertical;"
+              ></textarea>
+              <div class="invalid-feedback">Please write a comment.</div>
+            </div>
+
+            <!-- Rating -->
+            <div class="mb-4">
+              <label class="form-label" for="fb-rating">Rating</label>
+              <select class="form-select" id="fb-rating">
+                <option value="">Select a rating…</option>
+                <option value="5">⭐⭐⭐⭐⭐ — Excellent (5 Stars)</option>
+                <option value="4">⭐⭐⭐⭐ — Very Good (4 Stars)</option>
+                <option value="3">⭐⭐⭐ — Good (3 Stars)</option>
+                <option value="2">⭐⭐ — Fair (2 Stars)</option>
+                <option value="1">⭐ — Poor (1 Star)</option>
+              </select>
+              <div class="invalid-feedback">Please select a rating.</div>
+            </div>
+
+            <hr class="divider" />
+
+            <!-- Success message (inline) -->
+            <div id="feedback-success" class="alert-success-inline"></div>
+
+            <!-- Buttons -->
+            <div class="d-flex gap-3 flex-wrap">
+              <button type="submit" class="btn-gold">
+                💬 Submit Feedback
+              </button>
+              <a href="./dashboard.html" class="btn-ghost">
+                ← Back to Dashboard
+              </a>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- Note below form -->
+        <div class="text-center mt-4">
+          <p style="font-size:0.8rem; color:var(--text-dim);">
+            All feedback is stored in your browser's local storage only.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="container">
+      <p>© 2024 StudentPortal &nbsp;·&nbsp; Client-Side Only</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

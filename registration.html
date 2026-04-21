@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal — Register</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon">SP</span>
+        StudentPortal
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./registration.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="./dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="./courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="./feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Page Header ── -->
+  <div class="page-header">
+    <div class="container">
+      <div class="page-header-tag">Step 01 of 01</div>
+      <h1>Create Your Account</h1>
+      <p>Fill in the form below to register as a student. All fields are required.</p>
+    </div>
+  </div>
+
+  <!-- ── Registration Form ── -->
+  <div class="page-wrapper" style="padding-top:0;">
+    <div class="container">
+      <div class="form-section">
+        <div class="form-panel fade-in">
+
+          <div class="form-panel-header">
+            <h2>Student Registration</h2>
+            <p>Already registered? <a href="dashboard.html">Go to Dashboard →</a></p>
+          </div>
+
+          <form id="registration-form" novalidate>
+
+            <!-- Name -->
+            <div class="mb-4">
+              <label class="form-label" for="reg-name">Full Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="reg-name"
+                placeholder=""
+                autocomplete="name"
+              />
+              <div class="invalid-feedback">Full name is required.</div>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-4">
+              <label class="form-label" for="">Email Address</label>
+              <input
+                type="email"
+                class="form-control"
+                id="reg-email"
+                placeholder=""
+                autocomplete="email"
+              />
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-4">
+              <label class="form-label" for="reg-password">Password</label>
+              <input
+                type="password"
+                class="form-control"
+                id="reg-password"
+                placeholder="Minimum 6 characters"
+                autocomplete="new-password"
+              />
+              <div class="invalid-feedback">Password must be at least 6 characters.</div>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="mb-4">
+              <label class="form-label" for="reg-confirm">Confirm Password</label>
+              <input
+                type="password"
+                class="form-control"
+                id="reg-confirm"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+              />
+              <div class="invalid-feedback">Passwords do not match.</div>
+            </div>
+
+            <!-- Age & Gender row -->
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <label class="form-label" for="reg-age">Age</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="reg-age"
+                  placeholder=""
+                  inputmode="numeric"
+                />
+                <div class="invalid-feedback">Enter a valid numeric age.</div>
+              </div>
+              <div class="col-6">
+                <label class="form-label" for="reg-gender">Gender</label>
+                <select class="form-select" id="reg-gender">
+                  <option value="">Select…</option>
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                  <option value="other">Other</option>
+                  <option value="prefer_not">Prefer not to say</option>
+                </select>
+                <div class="invalid-feedback">Please select a gender.</div>
+              </div>
+            </div>
+
+            <hr class="divider" />
+
+            <button type="submit" class="btn-gold w-100" style="justify-content:center;">
+              Register & Continue →
+            </button>
+
+            <p style="text-align:center; font-size:0.8rem; margin-top:20px; color:var(--text-dim);">
+              Your data is stored locally in your browser only.
+            </p>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="container">
+      <p>© 2024 StudentPortal &nbsp;·&nbsp; Client-Side Only</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

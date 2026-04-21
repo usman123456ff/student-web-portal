@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal — Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon">SP</span>
+        StudentPortal
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./registration.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="./dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="./courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="./feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <div class="hero-badge">Academic Year 2024–25</div>
+          <h1 class="hero-title fade-in">
+            Your Academic
+            <span>Journey Starts Here.</span>
+          </h1>
+          <p class="hero-description fade-in">
+            A unified portal for students to register, manage courses,
+            track progress, and connect with their academic institution —
+            all in one place.
+          </p>
+          <div class="d-flex gap-3 flex-wrap fade-in">
+            <a href="./registration.html" class="btn-gold">
+              Get Started →
+            </a>
+            <a href="./dashboard.html" class="btn-ghost">
+              View Dashboard
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stat strip -->
+      <div class="stat-strip fade-in">
+        <div class="stat-item">
+          <div class="stat-number">4</div>
+          <div class="stat-label">Courses Available</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Online Access</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Portal Availability</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">5</div>
+          <div class="stat-label">Portal Sections</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Feature Cards ── -->
+  <section class="py-5">
+    <div class="container">
+      <div class="mb-5">
+        <p class="hero-badge d-inline-flex">What You Get</p>
+        <h2 style="color:var(--text); margin-top:16px;">Everything you need,<br>in one portal.</h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">📋</div>
+          <h4>Registration</h4>
+          <p>Create your student account with full validation. Your credentials are saved securely for session continuity.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎛️</div>
+          <h4>Dashboard</h4>
+          <p>A personalized home base showing your name, real-time clock, and quick links to every portal section.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📚</div>
+          <h4>Course Selection</h4>
+          <p>Browse and enroll in available courses. Your selections are remembered across sessions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h4>Feedback</h4>
+          <p>Share your experience and rate your courses. Your voice shapes the academic environment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA Banner ── -->
+  <section class="py-5" style="border-top:1px solid var(--border); margin-top:40px;">
+    <div class="container text-center" style="padding:60px 0;">
+      <p class="font-mono" style="color:var(--text-dim); font-size:0.8rem; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px;">Ready to begin?</p>
+      <h2 style="color:var(--text); margin-bottom:24px;">Register your account today.</h2>
+      <a href="./registration.html" class="btn-gold">Create Account →</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="container">
+      <p>© 2024 StudentPortal &nbsp;·&nbsp; Built with Bootstrap 5 &nbsp;·&nbsp; Client-Side Only</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
